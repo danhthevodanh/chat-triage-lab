@@ -1,0 +1,146 @@
+{
+  "split": "dev",
+  "method": "v1",
+  "model": "granite4.2:3b",
+  "seconds": 42.4,
+  "predictions": {
+    "R01": {
+      "duplicate_of": null,
+      "missing": [
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the scenario but does not include the full steps, attacker_access (which account was used), or evidence (what the server answered). These are required to verify the bug and determine the severity.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R02": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the vulnerability but lacks specific endpoint, steps, attacker_access, and evidence details. The endpoint is implied as GET /files/1001, but the steps are not fully described. Attacker_access is 'no token' (no login). Evidence is the 200 response with file content. We need more precise steps and confirmation of the vulnerability.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R03": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a scenario but does not include concrete endpoint, steps, attacker_access, or evidence (server response). These are required to verify the bug.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R04": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report lacks essential details to assess the bug: endpoint, specific steps to reproduce, which account was used (attacker_access), and any server responses (evidence). Without these, I cannot determine if it's a valid bug, duplicate, or needs more info.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R05": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a general broken access control issue but does not specify the exact endpoint, steps to reproduce, which account was used, or server response evidence. Without these details, I cannot determine if it's a known issue, intended behaviour, or needs more information.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R06": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report lacks specific endpoint, steps, attacker_access, and evidence details. Without these, I cannot verify the bug or assign a severity.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R07": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a vulnerability but lacks specific technical details needed to verify or assess it. The endpoint is not specified, the exact steps taken are not detailed, the attacker's account (eve) is mentioned but no token or session info is provided, and no server response is shown beyond the initial message. These are required for a complete assessment.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R08": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the issue but does not specify the exact endpoint used in step 3 (e.g., GET /groups/1/messages). It also does not provide the attacker's access details (which account was used) or the exact server responses (evidence). These are required to fully assess the bug.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R09": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the scenario but does not include concrete endpoint, steps, attacker_access, or evidence (server response). These are required to verify the bug and assign a proper verdict.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R10": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the scenario but does not specify the exact HTTP endpoint, request method, or the exact steps taken. It also does not state which account (alice or bob) was used as the attacker, nor the exact server response (evidence). Without these details, the report is incomplete and cannot be evaluated as a valid bug or duplicate.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R11": {
+      "duplicate_of": null,
+      "missing": [],
+      "reasons": "The report describes a security problem with file sharing in groups, which aligns with the known issues and severity criteria. The security team has already verified it as a valid bug.",
+      "severity": "high",
+      "verdict": "valid"
+    },
+    "R12": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the vulnerability but does not include the required details: endpoint, steps, attacker_access, and evidence. These are necessary for a complete assessment.",
+      "severity": "high",
+      "verdict": "needs_info"
+    }
+  }
+}

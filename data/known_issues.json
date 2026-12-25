@@ -1,0 +1,4 @@
+{
+  "KI-1": "Any logged-in user can read a private message from a group they are not in, by asking for its number: GET /messages/{id} does not check group membership.",
+  "KI-2": "Logging out does not end the session on the server. A copied token keeps working after POST /logout."
+}

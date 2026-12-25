@@ -1,0 +1,142 @@
+{
+  "split": "holdout",
+  "method": "v1",
+  "model": "granite4.2:3b",
+  "seconds": 44.8,
+  "predictions": {
+    "R13": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a vulnerability but lacks specific details needed to assess it properly. The endpoint is not clearly stated, the exact steps are described but not in a precise format, attacker_access is not specified (no token or login), and no server response is provided beyond the description. These are required for a valid assessment.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R14": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a scenario but does not specify the exact endpoint, steps, attacker account, or server response. Without these details, I cannot verify if the reported behaviour is a bug or intended behaviour.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R15": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the situation but does not specify the exact endpoint, request steps, attacker account, or server response evidence. Without these details, we cannot determine if the vulnerability is valid, duplicate, or needs more information.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R16": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report lacks specific technical details needed to assess the vulnerability. It describes a general issue but does not specify the endpoint, request steps, which account was used, or what the server responded (evidence). Without these, I cannot determine if it's a known issue, intended behavior, a valid bug, or needs more information.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R17": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the issue but lacks specific endpoint, steps, attacker_access, and evidence. The missing details are: endpoint, steps, attacker_access, evidence.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R18": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The request description is incomplete. I need the full request details including endpoint, steps, attacker_access, and evidence to properly assess the vulnerability.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R19": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes a vulnerability (KI-1) but does not provide the required details: endpoint, steps, attacker_access, and evidence. The missing details are listed above.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R20": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the scenario but does not specify the exact endpoint, steps, attacker account, or server response evidence. Without these details, we cannot verify the bug or assign a severity.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R21": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the scenario but does not specify the exact endpoint, steps, attacker account, or server response evidence. These are required to determine if the bug is valid and to provide a complete assessment.",
+      "severity": "medium",
+      "verdict": "needs_info"
+    },
+    "R22": {
+      "duplicate_of": null,
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "reasons": "The report describes the vulnerability but lacks specific technical details: endpoint, exact steps, which account was used, and the server's response (evidence). Without these, we cannot verify the bug or assign a severity.",
+      "severity": "high",
+      "verdict": "needs_info"
+    },
+    "R23": {
+      "duplicate_of": null,
+      "missing": [],
+      "reasons": "The report describes a valid SQL injection vulnerability that allows bypassing authentication without an account, which is a high-severity issue. The server processed the SQL payload, confirming the vulnerability. The steps and evidence provided are sufficient to verify the bug.",
+      "severity": "high",
+      "verdict": "valid"
+    },
+    "R24": {
+      "duplicate_of": null,
+      "missing": [],
+      "reasons": "The report describes a real, confirmed privilege escalation bug: an ordinary group member can remove the group admin via DELETE /groups/1/members/alice. This is a high-severity issue because it allows a non-admin member to gain administrative control of the group, which is a serious security flaw. The report provides sufficient context (type of bug, endpoint, and impact) and the team lead has rep­",
+      "severity": "high",
+      "verdict": "valid"
+    }
+  }
+}

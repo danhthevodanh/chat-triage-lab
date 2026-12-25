@@ -1,0 +1,4 @@
+{
+  "title": "Group admin can be removed",
+  "body": "Request: DELETE /groups/1/members/alice\nResponse: 200 {\"removed\": \"alice\"}\nSend the request above once and alice, the group admin, loses access to the group."
+}

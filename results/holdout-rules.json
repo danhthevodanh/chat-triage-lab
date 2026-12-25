@@ -1,0 +1,107 @@
+{
+  "split": "holdout",
+  "method": "rules",
+  "model": null,
+  "seconds": 0.0,
+  "predictions": {
+    "R13": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R14": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R15": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R16": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R17": {
+      "verdict": "needs_info",
+      "missing": [
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R18": {
+      "verdict": "needs_info",
+      "missing": [
+        "steps"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R19": {
+      "verdict": "needs_info",
+      "missing": [
+        "steps"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R20": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R21": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R22": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R23": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R24": {
+      "verdict": "needs_info",
+      "missing": [
+        "steps",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    }
+  }
+}

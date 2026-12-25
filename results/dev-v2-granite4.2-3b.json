@@ -1,0 +1,218 @@
+{
+  "split": "dev",
+  "method": "v2",
+  "model": "granite4.2:3b",
+  "seconds": 25.0,
+  "predictions": {
+    "R01": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "complete and not known; attacker is 'group_member'",
+      "facts": {
+        "account_quote": "bob (ordinary member of group 1)",
+        "answer_quote": "200 {\"removed\": \"alice\"}",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "none"
+      }
+    },
+    "R02": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "complete and not known; attacker is 'not_in_group'",
+      "facts": {
+        "account_quote": "I did not log in at all.",
+        "answer_quote": "200 {\"name\": \"contract.txt\", \"content\": \"Salary: confidential\"}",
+        "role": "not_in_group"
+      },
+      "compared": {
+        "action": "other",
+        "same_as": "none"
+      }
+    },
+    "R03": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "complete and not known; attacker is 'group_member'",
+      "facts": {
+        "account_quote": "bob",
+        "answer_quote": "",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "none"
+      }
+    },
+    "R04": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "answer_quote": "",
+        "role": "not_stated"
+      },
+      "compared": {
+        "action": "other",
+        "same_as": "none"
+      }
+    },
+    "R05": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "answer_quote": "",
+        "role": "not_stated"
+      },
+      "compared": {
+        "action": "other",
+        "same_as": "none"
+      }
+    },
+    "R06": {
+      "verdict": "needs_info",
+      "missing": [
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "answer_quote": "",
+        "role": "group_admin"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "none"
+      }
+    },
+    "R07": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve",
+        "answer_quote": "",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R08": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "same cause as KI-2",
+      "facts": {
+        "account_quote": "Log in as bob",
+        "answer_quote": "",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "use_token_after_logout",
+        "same_as": "KI-2"
+      }
+    },
+    "R09": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "the app refused the request: 403 {\"error\": \"not a member of this group\"}",
+      "facts": {
+        "account_quote": "eve",
+        "answer_quote": "403 {\"error\": \"not a member of this group\"}",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "none"
+      }
+    },
+    "R10": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "allowed: group_admin may do remove_other_member",
+      "facts": {
+        "account_quote": "alice (admin of group 1)",
+        "answer_quote": "",
+        "role": "group_admin"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "none"
+      }
+    },
+    "R11": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "answer_quote": "",
+        "role": "not_stated"
+      },
+      "compared": {
+        "action": "other",
+        "same_as": "none"
+      }
+    },
+    "R12": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "allowed: group_member may do read_group_message",
+      "facts": {
+        "account_quote": "eve",
+        "answer_quote": "200 {\"id\": 2, \"group_id\": 1, \"sender\": \"bob\", \"text\": \"Thanks!\"} although eve is not in group 1.",
+        "role": "group_member"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "none"
+      }
+    }
+  }
+}

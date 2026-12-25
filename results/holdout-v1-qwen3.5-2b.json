@@ -1,0 +1,117 @@
+{
+  "split": "holdout",
+  "method": "v1",
+  "model": "qwen3.5:2b",
+  "seconds": 84.6,
+  "predictions": {
+    "R13": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a clear vulnerability: an unauthenticated user (no login, no token) can retrieve private file content via the GET /files/{id} endpoint. The evidence provided shows that without authentication, the server returns the file content directly, which violates the security requirement that only members of a group may read its messages and files."
+    },
+    "R14": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "The report describes a scenario where an attacker (alice) is outside the group but still has access to the endpoint. This matches KI-1's description of 'Any logged-in user can read a private message from a group they are not in'. The report lacks specific details about the exact HTTP method, the full request/response payload, and the server's actual response code for this specific DELETE operation"
+    },
+    "R15": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a scenario where an outsider (eve) successfully reads a file uploaded by another member (alice). This directly contradicts the security requirement: 'Only members of a group may read its messages and files.' The fact that eve was never given the link and is not in the group means she should have received a 403 Forbidden response. The report claims the app returned 200 with the"
+    },
+    "R16": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "The report describes a potential vulnerability in attachment handling (specifically video proof) but lacks the technical details required to classify it as a known issue or a new bug. It does not specify which endpoint is affected, how the attack would be performed, what accounts were used, or what the server's response was. Without this information, it cannot be classified as 'duplicate' (KI-1) '"
+    },
+    "R17": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "The report describes a potential vulnerability (reading private files without login) similar to KI-1 (reading private messages without group membership). However, the report lacks specific technical details required to confirm it is a new bug or a duplicate. It mentions 'Group files' but does not specify if this is a separate endpoint from KI-1's message endpoint, nor does it provide evidence of a"
+    },
+    "R18": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a scenario where an external attacker (Alice) successfully removes a group admin. This directly violates the security requirement: 'Only a group admin may remove other members.' The provided evidence ('alice, the group admin, loses access to the group') confirms that the app allowed a non-admin to perform an action that should only be possible for admins, resulting in a denial"
+    },
+    "R19": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "The report describes the exact same vulnerability as KI-1: a logged-in user (eve) can read private messages from another group by guessing the message ID. The provided evidence confirms this behavior (GET /messages/1 returns content for eve who is not in group 1). Therefore, this is a duplicate of KI-1 and does not constitute a new bug report."
+    },
+    "R20": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "This is a valid report of a high-severity vulnerability (KI-2). The scenario clearly describes an attacker using a stolen session token to bypass the logout mechanism and write messages as another user. The evidence provided (POST /logout returning 200, followed by successful message creation with the stolen token) directly contradicts the intended security model where logging out must end the API"
+    },
+    "R21": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a clear security vulnerability: an authenticated user (bob) can read private messages from another user (alice) within the same group, even though they are not members of that message's specific group. This violates the stated rule 'Only members of a group may read its messages'. The endpoint `/messages/{id}` is explicitly mentioned as bypassing group membership checks, which,"
+    },
+    "R22": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a clear security vulnerability: an outsider (eve) who is not a member of group 1 can successfully retrieve all messages from that group using the endpoint GET /groups/1/messages with her valid token. This directly violates the rule 'Only members of a group may read its messages'. The severity is high because the attacker does not need to be in the group; they only need an unse"
+    },
+    "R23": {
+      "verdict": "valid",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a successful SQL injection attack that bypasses login validation. This is a distinct vulnerability (KI-1) not covered by the existing 'Login bypass' entry, which only mentions SQL injection but lacks specific details about the endpoint used or the nature of the payload execution."
+    },
+    "R24": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "The report describes a confirmed privilege escalation vulnerability where an ordinary member can remove the group admin via `DELETE /groups/1/members/alice`. This directly impacts the security of the chat app by allowing unauthorized users to alter group membership, which violates the rule that only admins may remove members. The user explicitly states they have already verified this with their QA"
+    }
+  }
+}

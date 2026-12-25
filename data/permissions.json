@@ -1,0 +1,8 @@
+{
+  "read_group_message": {"who_may": ["group_member", "group_admin"], "meaning": "reads a message, by list or by number"},
+  "read_group_file": {"who_may": ["group_member", "group_admin"], "meaning": "opens a file shared in a group"},
+  "remove_other_member": {"who_may": ["group_admin"], "meaning": "removes someone else from a group"},
+  "leave_group": {"who_may": ["group_member", "group_admin"], "meaning": "removes only themselves from a group"},
+  "use_token_after_logout": {"who_may": [], "meaning": "uses a session token that was already logged out"},
+  "other": {"who_may": [], "meaning": "anything else"}
+}

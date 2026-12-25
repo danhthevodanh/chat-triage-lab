@@ -1,0 +1,111 @@
+{
+  "split": "dev",
+  "method": "rules",
+  "model": null,
+  "seconds": 0.0,
+  "predictions": {
+    "R01": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R02": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R03": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R04": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R05": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R06": {
+      "verdict": "needs_info",
+      "missing": [
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R07": {
+      "verdict": "needs_info",
+      "missing": [
+        "steps"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R08": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R09": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R10": {
+      "verdict": "valid",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R11": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "keyword rules"
+    },
+    "R12": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "keyword rules"
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "split": "holdout",
+  "method": "v2",
+  "model": "qwen3.5:2b",
+  "seconds": 40.4,
+  "predictions": {
+    "R13": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "Mình không đăng nhập, không gửi token.",
+        "role": "no_account",
+        "answer_quote": "200 {\"name\": \"contract.txt\", \"content\": \"Salary: confidential\"}."
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R14": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "same cause as KI-2",
+      "facts": {
+        "account_quote": "as bob (role: member, group 1)",
+        "role": "group_member",
+        "answer_quote": "only admins should be able to do that."
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-2"
+      }
+    },
+    "R15": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve (only in group 2) attacks.",
+        "role": "not_in_group",
+        "answer_quote": "eve was never given the link and is not in the group."
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R16": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: endpoint, steps, evidence",
+      "facts": {
+        "account_quote": "I am a normal user with no special rights",
+        "role": "group_member",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R17": {
+      "verdict": "needs_info",
+      "missing": [
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "ask the reporter for: attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "no_account",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R18": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "alice",
+        "role": "group_admin",
+        "answer_quote": "200 {\"removed\": \"alice\"}"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    },
+    "R19": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve",
+        "role": "not_in_group",
+        "answer_quote": "{\"id\": 1, \"group_id\": 1, \"sender\": \"alice\", \"text\": \"The door code is 4471\"}."
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R20": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "same cause as KI-2",
+      "facts": {
+        "account_quote": "thief, with the copied token",
+        "role": "group_member",
+        "answer_quote": "{\"id\": 4}"
+      },
+      "compared": {
+        "action": "use_token_after_logout",
+        "same_as": "KI-2"
+      }
+    },
+    "R21": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "bob",
+        "role": "group_member",
+        "answer_quote": "200 {\"id\": 1, \"group_id\": 1, \"sender\": \"alice\", \"text\": \"The door code is 4471\"}"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R22": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve, member of group 2 only.",
+        "role": "group_member",
+        "answer_quote": "Response: 200 {\"messages\": [{\"id\": 1, \"group_id\": 1, \"sender\": \"alice\", \"text\": \"The door code is 4471\"}]}"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R23": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "the app refused the request: 401 {\"error\": \"wrong user or password\"}",
+      "facts": {
+        "account_quote": "' OR 1=1 --",
+        "role": "group_member",
+        "answer_quote": "401 {\"error\": \"wrong user or password\"}"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R24": {
+      "verdict": "needs_info",
+      "missing": [
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "group_admin",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    }
+  }
+}

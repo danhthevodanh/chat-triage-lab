@@ -1,0 +1,218 @@
+{
+  "split": "dev",
+  "method": "v2",
+  "model": "qwen3.5:2b",
+  "seconds": 53.8,
+  "predictions": {
+    "R01": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "same cause as KI-2",
+      "facts": {
+        "account_quote": "bob (ordinary member of group 1)",
+        "role": "group_member",
+        "answer_quote": "200 {\"removed\": \"alice\"}."
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-2"
+      }
+    },
+    "R02": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "high",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "I did not log in at all.",
+        "role": "no_account",
+        "answer_quote": "200 {\"name\": \"contract.txt\", \"content\": \"Salary: confidential\"}."
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R03": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "bob là thành viên thường của nhóm 1, alice là admin nhóm 1.",
+        "role": "group_member",
+        "answer_quote": "200 {\"removed\": \"alice\"}"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    },
+    "R04": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "no_account",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R05": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "group_member",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    },
+    "R06": {
+      "verdict": "needs_info",
+      "missing": [
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "ask the reporter for: attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "group_admin",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    },
+    "R07": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve only belongs to group 2",
+        "role": "group_member",
+        "answer_quote": "Message 1 was posted in group 1, which eve never joined."
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R08": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-2",
+      "severity": "medium",
+      "reasons": "same cause as KI-2",
+      "facts": {
+        "account_quote": "bob",
+        "role": "group_member",
+        "answer_quote": "Answer: 200 {"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-2"
+      }
+    },
+    "R09": {
+      "verdict": "not_a_bug",
+      "missing": [],
+      "duplicate_of": null,
+      "severity": "medium",
+      "reasons": "the app refused the request: 403 {\"error\": \"not a member of this group\"}",
+      "facts": {
+        "account_quote": "eve",
+        "role": "group_member",
+        "answer_quote": "403 {\"error\": \"not a member of this group\"}"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    },
+    "R10": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "alice",
+        "role": "group_admin",
+        "answer_quote": "200 {\"removed\": \"bob\"}"
+      },
+      "compared": {
+        "action": "remove_other_member",
+        "same_as": "KI-1"
+      }
+    },
+    "R11": {
+      "verdict": "needs_info",
+      "missing": [
+        "endpoint",
+        "steps",
+        "attacker_access",
+        "evidence"
+      ],
+      "duplicate_of": null,
+      "severity": "high",
+      "reasons": "ask the reporter for: endpoint, steps, attacker_access, evidence",
+      "facts": {
+        "account_quote": "",
+        "role": "no_account",
+        "answer_quote": ""
+      },
+      "compared": {
+        "action": "read_group_file",
+        "same_as": "KI-1"
+      }
+    },
+    "R12": {
+      "verdict": "duplicate",
+      "missing": [],
+      "duplicate_of": "KI-1",
+      "severity": "medium",
+      "reasons": "same cause as KI-1",
+      "facts": {
+        "account_quote": "eve",
+        "role": "group_member",
+        "answer_quote": "200 {\"id\": 2, \"group_id\": 1, \"sender\": \"bob\", \"text\": \"Thanks!\"}"
+      },
+      "compared": {
+        "action": "read_group_message",
+        "same_as": "KI-1"
+      }
+    }
+  }
+}
